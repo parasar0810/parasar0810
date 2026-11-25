@@ -1,192 +1,35 @@
+## Priyanshu Parasar
 
-Hi , I'm Priyanshu Parasar
+**Software Engineer · Backend Systems & Applied AI**
+B.Tech Computer Science, BML Munjal University (2027) · Gurugram, Haryana, India
+Open to software engineering internships and 2027 graduate roles.
 
-AI/ML Engineer • Backend Developer • Computer Science Student
+I build backend services and the infrastructure around AI models: evaluation harnesses, policy gates, observability, and idempotent data paths. I care about measuring what I build — including when the result is "no improvement".
 
-Building AI systems, intelligent automation, backend services, and
-distributed applications.
+**Portfolio:** [priyanshu-portfolio-beryl-theta.vercel.app](https://priyanshu-portfolio-beryl-theta.vercel.app) · **LinkedIn:** [parasar-priyanshu](https://www.linkedin.com/in/parasar-priyanshu) · **Email:** pparasar2004@gmail.com
 
+---
 
+### Featured work
 
-:::
+| Project | What it is | Stack |
+|---|---|---|
+| **[AegisOps](https://github.com/parasar0810/Aegisops)** | Multi-agent incident investigation: Prometheus alert → evidence-backed diagnosis → human-approved, allowlisted remediation → re-measured recovery, recorded in a hash-chained replay log. Eight fault scenarios run live on AWS; 117 + 12 automated tests. Its benchmark found **no** accuracy gain from multi-agent over a single LLM call, and I published that. | Python · FastAPI · Google ADK · CrewAI · MCP · A2A · Gemini · Prometheus · Docker · AWS |
+| **[OWN-AI](https://github.com/parasar0810/OWN-AI)** | Brute-force, KD-tree and HNSW nearest-neighbour search written from scratch, with a reproducible benchmark, an index explorer and a citation-checked RAG pipeline on local Ollama models. Started in C++, reimplemented in Python. | Python · NumPy · FastAPI · Ollama · React |
+| **[UPI Offline Mesh](https://github.com/parasar0810/UpiWithoutInternet)** | Offline payment network **simulation**: gossip routing through untrusted phones, AES-256-GCM + RSA-OAEP encryption, Ed25519-signed payments, at-most-once settlement per packet in PostgreSQL. Started in Java, reimplemented in Node.js. | Node.js · Express · PostgreSQL · node:crypto · React |
+| **[Live Meeting Copilot](https://github.com/parasar0810/Live-meeting-transcript)** | Four concurrent LangGraph agents over a streaming transcript, with drop-oldest backpressure and per-client fan-out over WebSockets. | Python · FastAPI · asyncio · LangGraph · ChromaDB |
+| **[SAR Imagery Colorization](https://github.com/parasar0810/SAR-Imagery-Colorization)** | Inference service, web workbench and tests around an open-source Attention-U-Net GAN for SAR → optical translation (model by Fahad Ur Rehman, MIT — credited in the repo). | PyTorch · FastAPI · React · Docker |
+| **[Portfolio](https://github.com/parasar0810/priyanshu-portfolio)** | Case studies for the projects above. | Next.js · TypeScript · Tailwind |
 
-👨‍💻 About Me
+Smaller backend systems: [FlowGuard](https://github.com/parasar0810/Flowguard) (Redis Lua token-bucket and sliding-window rate limiting) · [Meterly](https://github.com/parasar0810/meterly) (multi-tenant billing with a double-entry ledger, .NET) · [AegisPay](https://github.com/parasar0810/-AegisPay-) (idempotent payment processing with reconciliation).
 
-🎓 B.Tech Computer Science Engineering student at BML Munjal
-University
+### Experience
+- **iSON Technologies** — AI & Automation Engineer Intern (May 2025 – present). Validated an ML ticket-routing model on a 2,273-ticket holdout; cut dangerous misrouting from 1.10% to 0.35% with per-class thresholds; refactored inference from ~45–90 s to ~4.5 ms per ticket.
+- **Tata Technologies** — AI & ML Intern (Jun – Aug 2025). CNN traffic-sign detection (95%+ accuracy, 43+ classes) served through a Flask API.
+- **Tata Motors** — Full Stack Developer Intern (Dec 2024 – Jan 2025). Ticket-management system with Node.js, React, MySQL, JWT and RBAC.
 
-🤖 Interested in AI/ML, RAG, vector search, intelligent
-automation, and backend engineering
-
-⚙️ Building scalable APIs, distributed systems, and
-production-oriented applications
-
-💼 AI & Automation Engineer Intern at iSON Technologies
-
-🧠 Previous AI/ML experience at Tata Technologies
-
-🌐 Previous Full Stack experience at Tata Motors
-
-🚀 Currently focused on building practical AI and infrastructure
-projects
-
-💼 Experience
-
-iSON Technologies --- AI & Automation Engineer Intern
-
-AI/ML • Production Systems • Automation
-
-Worked on production AI/automation systems and model error analysis.
-
-Investigated model-routing failures using holdout data and live
-traffic.
-
-Worked on inference optimization, configurable business rules, and
-class-specific decision thresholds.
-
-Tata Technologies --- AI & ML Intern
-
-Computer Vision • CNNs • Flask
-
-Worked on traffic-sign detection for ADAS-oriented applications.
-
-Performed data preparation, augmentation, class balancing, and model
-evaluation.
-
-Built a Flask-based REST inference API.
-
-Tata Motors --- Full Stack Developer Intern
-
-Node.js • React • MySQL • REST APIs
-
-Built and worked on a ticket-management application.
-
-Worked with REST APIs, authentication, role-based access control,
-MySQL, and modular backend services.
-
-🚀 Featured Projects
-
-🤖 OWN-AI --- Vector Search & RAG Platform
-
-A custom AI retrieval platform focused on understanding how vector
-databases and RAG systems work internally.
-
-Highlights - Implemented vector search using HNSW, KD-Tree, and
-brute-force approaches. - Supports cosine, Euclidean, and Manhattan
-distance metrics. - Built document chunking and embedding pipelines. -
-Integrated Ollama for embedding generation and local LLM
-workflows. - Implemented semantic retrieval and RAG-based question
-answering. - Exposes REST APIs for document ingestion, search,
-benchmarking, and querying.
-
-Focus: Python FastAPI Vector Search HNSW KD-Tree RAG
-Ollama Embeddings
-
-💳 UPI Offline Mesh --- Offline Payment System
-
-An offline payment architecture designed around device-to-device
-propagation and eventual internet-based settlement.
-
-Highlights - Built an offline payment mesh using Node.js and
-Express.js. - Simulated phone-to-phone gossip routing with
-TTL-based propagation. - Implemented internet-bridge settlement when
-connectivity becomes available. - Used AES-256-GCM and RSA-OAEP for
-secure payment communication. - Implemented SHA-256-based idempotency
-and replay protection. - Designed transactional settlement and
-concurrent duplicate handling.
-
-Focus: JavaScript Node.js Express.js PostgreSQL REST APIs
-Cryptography Distributed Systems
-
-💰 AegisPay --- Asynchronous Payment Engine
-
-A backend-focused payment processing system designed around asynchronous
-processing and event-driven architecture.
-
-Focus: Java Spring Boot Kafka PostgreSQL REST APIs
-Event-Driven Architecture
-
-🛡️ FlowGuard --- Distributed API Gateway
-
-A distributed API gateway and rate-limiting system designed to control
-API traffic and protect backend services.
-
-Focus: Spring Boot Rate Limiting Distributed Systems
-Load Balancing REST APIs
-
-🛠️ Technical Skills
-
-Languages
-
-Python JavaScript TypeScript Java C++ SQL Bash
-
-Backend & APIs
-
-Node.js Express.js FastAPI REST APIs Microservices
-Event-Driven Architecture
-
-AI / ML
-
-PyTorch TensorFlow Scikit-learn HuggingFace LLM Integration
-RAG Vector Search Embeddings CNNs
-
-Databases
-
-PostgreSQL MySQL Redis pgvector Query Optimization Indexing
-Transactions
-
-Distributed Systems
-
-Kafka Rate Limiting Load Balancing Fault Tolerance
-Concurrency Control Idempotency
-
-Tools & DevOps
-
-Git Docker CI/CD Linux Postman API Testing
-
-🧠 What I'm Currently Learning
-
-☕ Java & object-oriented programming
-
-🗄️ DBMS & advanced SQL
-
-🖥️ Operating systems
-
-🌐 Computer networks & HTTP
-
-⚙️ Backend engineering
-
-🔐 API security
-
-🐳 Docker & DevOps
-
-🏗️ System design
-
-🤖 AI agents, RAG, and production AI systems
-
-📌 What I Like Building
-
-AI Systems
-    ↓
-LLMs → RAG → Embeddings → Vector Search → Intelligent Automation
-
-Backend Systems
-    ↓
-APIs → Databases → Caching → Authentication → Scalability
-
-Distributed Systems
-    ↓
-Messaging → Rate Limiting → Fault Tolerance → Idempotency
-
-📫 Connect With Me
-
-::: {align="center"}
-
-
-:::
-
-::: {align="center"}
-
-🚀 Building. Learning. Shipping.
-
-:::
+### Tools I’ve used in real projects
+**Languages:** Python, TypeScript, JavaScript, Java, SQL, C++, Bash
+**Backend:** FastAPI, Node.js, Express, Flask, Spring Boot, PostgreSQL, MySQL, Redis
+**AI / ML:** PyTorch, TensorFlow, scikit-learn, Google ADK, CrewAI, LangGraph, MCP, Ollama, Gemini, RAG, vector search
+**Infrastructure:** Docker, AWS (EC2, SSM), nginx, Prometheus, Grafana, GitHub Actions, Linux
